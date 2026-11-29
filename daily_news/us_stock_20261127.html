@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美股新聞簡報 — 2026-11-27</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f4f6f9; color: #1a1a2e; padding: 32px 16px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%); color: #fff; border-radius: 12px; padding: 32px 36px; margin-bottom: 28px; }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+    header .subtitle { font-size: 0.95rem; opacity: 0.75; }
+    .card { background: #fff; border-radius: 10px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+    h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; color: #0f3460; border-bottom: 2px solid #e8edf8; padding-bottom: 8px; }
+    h3 { font-size: 0.98rem; font-weight: 700; margin: 18px 0 10px; color: #16213e; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th { text-align: left; padding: 10px 14px; background: #f0f4ff; color: #0f3460; font-weight: 600; border-bottom: 2px solid #dce3f5; }
+    td { padding: 10px 14px; border-bottom: 1px solid #eef0f5; }
+    tr:last-child td { border-bottom: none; }
+    .up { color: #16a34a; font-weight: 600; }
+    .down { color: #dc2626; font-weight: 600; }
+    .badge { display: inline-block; font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; font-weight: 600; vertical-align: middle; margin-left: 6px; }
+    .badge-weekly { background: #dcfce7; color: #166534; }
+    .badge-short { background: #fef3c7; color: #92400e; }
+    .badge-ipo { background: #ede9fe; color: #5b21b6; }
+    .event-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 640px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; }
+    .event-card.primary { border-color: #93c5fd; background: #eff6ff; }
+    .event-card.secondary { border-color: #a7f3d0; background: #f0fdf4; }
+    .event-card.warning { border-color: #fcd34d; background: #fffbeb; }
+    .event-card.purple { border-color: #c4b5fd; background: #f5f3ff; }
+    .event-card h4 { font-size: 0.88rem; font-weight: 700; margin-bottom: 8px; color: #1e40af; }
+    .event-card.secondary h4 { color: #065f46; }
+    .event-card.warning h4 { color: #92400e; }
+    .event-card.purple h4 { color: #5b21b6; }
+    .event-card p, .event-card ul { font-size: 0.87rem; line-height: 1.65; color: #374151; }
+    .event-card ul { padding-left: 16px; }
+    .event-card li { margin-bottom: 4px; }
+    .timeline { border-left: 3px solid #0f3460; padding-left: 20px; margin: 16px 0; }
+    .timeline-item { position: relative; margin-bottom: 18px; }
+    .timeline-item::before { content: ''; position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; background: #0f3460; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 2px #0f3460; }
+    .timeline-date { font-size: 0.75rem; color: #6b7280; font-weight: 600; margin-bottom: 2px; }
+    .timeline-content { font-size: 0.88rem; color: #374151; line-height: 1.6; }
+    .macro-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+    @media (max-width: 640px) { .macro-grid { grid-template-columns: 1fr 1fr; } }
+    .macro-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; text-align: center; }
+    .macro-box .label { font-size: 0.75rem; color: #6b7280; margin-bottom: 4px; }
+    .macro-box .value { font-size: 1.05rem; font-weight: 700; color: #1a1a2e; }
+    .macro-box .change { font-size: 0.8rem; margin-top: 3px; }
+    .stock-table th, .stock-table td { padding: 8px 12px; font-size: 0.88rem; }
+    .tag { display: inline-block; background: #e0f2fe; color: #0369a1; font-size: 0.72rem; padding: 2px 7px; border-radius: 4px; margin-right: 4px; }
+    .tag.chip { background: #ede9fe; color: #5b21b6; }
+    .tag.ai { background: #fce7f3; color: #9d174d; }
+    .tag.ev { background: #dcfce7; color: #166534; }
+    .tag.pharma { background: #fef3c7; color: #92400e; }
+    .tag.ipo { background: #f3e8ff; color: #6b21a8; }
+    .breadth { display: flex; gap: 16px; margin: 12px 0; }
+    .breadth-box { flex: 1; text-align: center; padding: 10px; border-radius: 8px; font-size: 0.88rem; }
+    .breadth-box.up-box { background: #f0fdf4; border: 1px solid #a7f3d0; }
+    .breadth-box.down-box { background: #fff5f5; border: 1px solid #fca5a5; }
+    .breadth-box .num { font-size: 1.2rem; font-weight: 700; display: block; margin-bottom: 2px; }
+    .risk-list { list-style: none; }
+    .risk-list li { padding: 10px 14px; margin-bottom: 8px; background: #fff5f5; border-left: 3px solid #f87171; border-radius: 4px; font-size: 0.9rem; line-height: 1.6; }
+    .sources { font-size: 0.82rem; color: #6b7280; list-style: none; }
+    .sources a { color: #0f3460; text-decoration: none; }
+    .sources a:hover { text-decoration: underline; }
+    .sources li { margin-bottom: 6px; padding: 4px 0; border-bottom: 1px solid #f3f4f6; }
+    .sources li:last-child { border-bottom: none; }
+    .source-category { font-weight: 700; color: #374151; font-size: 0.8rem; margin: 12px 0 6px; text-transform: uppercase; letter-spacing: 0.05em; }
+    footer { text-align: center; font-size: 0.8rem; color: #9ca3af; margin-top: 32px; padding-top: 20px; border-top: 1px solid #e5e7eb; }
+    .highlight-bar { background: linear-gradient(135deg, #0f3460, #1e40af); color: white; border-radius: 8px; padding: 14px 20px; margin-bottom: 16px; font-size: 0.9rem; line-height: 1.6; }
+    .highlight-bar strong { font-size: 1rem; }
+    .week-summary { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 8px; padding: 12px 16px; margin-top: 12px; font-size: 0.88rem; color: #374151; line-height: 1.6; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>🇺🇸 美股新聞簡報</h1>
+    <div class="subtitle">2026 年 11 月 27 日（週五，感恩節後縮短交易日，下午 1:00 ET 收盤）| 由 Claude Routine 自動生成</div>
+  </header>
+
+  <!-- INDEX TABLE -->
+  <div class="card">
+    <h2>主要指數收盤</h2>
+    <div class="highlight-bar">
+      <strong>今日市場焦點：</strong>感恩節後縮短交易，AI 晶片股全線大漲帶動三大指數走高。SanDisk（SNDK）+15.96% 為 S&P 500 當日最強，本週反彈主因為 Nvidia CEO 黃仁勳（11/23）復職。Anthropic（ANT）IPO（11/19）後繼續大漲。S&P 500 本週 +5.6%（2025 年 4 月以來最強）。聯準會 12 月升息機率接近 99%，10 年期殖利率 4.94%。
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>指數</th>
+          <th>收盤價</th>
+          <th>漲跌點</th>
+          <th>漲跌幅</th>
+          <th>本週累計</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>道瓊工業指數 (DJIA)</strong></td>
+          <td>50,774.94</td>
+          <td class="up">+591.99</td>
+          <td class="up">+1.18%</td>
+          <td><span class="badge badge-weekly">週 +5.5%（2022 最強）</span></td>
+        </tr>
+        <tr>
+          <td><strong>標普 500 (S&amp;P 500)</strong></td>
+          <td>7,297.49</td>
+          <td class="up">+115.14</td>
+          <td class="up">+1.60%</td>
+          <td><span class="badge badge-weekly">週 +5.6%（2025 最強）</span></td>
+        </tr>
+        <tr>
+          <td><strong>納斯達克綜合 (Nasdaq)</strong></td>
+          <td>24,129.50</td>
+          <td class="up">+544.52</td>
+          <td class="up">+2.31%</td>
+          <td><span class="badge badge-weekly">週 +6.7%</span></td>
+        </tr>
+        <tr>
+          <td><strong>羅素 2000 (Russell 2000)</strong></td>
+          <td>2,750.30</td>
+          <td class="up">+46.26</td>
+          <td class="up">+1.71%</td>
+          <td><span class="badge badge-short">半日縮短交易</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="week-summary">
+      <strong>月度視角：</strong>儘管本週強勁反彈，S&P 500 11 月仍累計下跌約 <strong>3.7%</strong>，納斯達克下跌約 <strong>5.1%</strong>。Nvidia 市值本週大幅回復，但較 11 月初高峰仍低逾 <strong>40%</strong>。
+    </div>
+  </div>
+
+  <!-- KEY EVENTS -->
+  <div class="card">
+    <h2>重大市場事件</h2>
+
+    <h3>11 月事件鏈 — 本週漲勢的歷史背景</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">11 月 12 日</div>
+        <div class="timeline-content"><strong>Nvidia CEO 黃仁勳突然辭職</strong>：涉嫌與一名協助向中國輸送情報與先進晶片的女商人有關聯的醜聞。Nvidia 盤中重挫 14%，收跌 4.3%，觸發 AI 股全面拋售潮，全球市場蒸發近 <strong>6 兆美元</strong>；Nvidia 市值較高峰跌去逾 1.22 兆美元（-23.8%）。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">11 月 19 日</div>
+        <div class="timeline-content"><strong>Anthropic（ANT）歷史性 IPO</strong>：在那斯達克掛牌，IPO 定價 83 美元/股（估值約 1.5 兆美元），開盤報 111.50 美元（+34.3%），成為史上規模最大科技股 IPO 之一，振奮市場情緒。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">11 月 23 日（關鍵轉折）</div>
+        <div class="timeline-content"><strong>黃仁勳復職，川普（Trump）直接介入</strong>：Nvidia 董事會宣佈黃仁勳復職，市場報導川普總統親自施壓促成此結果。Nvidia 股價當日暴漲 <strong>+31%</strong>，市值單日增加逾 9,500 億美元；那斯達克單日飆升 6.5%，開啟強力反彈。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">11 月 27 日（本日）</div>
+        <div class="timeline-content"><strong>感恩節後縮短交易，AI 晶片股持續反彈</strong>：S&P 500 全部 11 大板塊全數上漲，AI 記憶體/儲存股領漲。盤中傳出 Nvidia Blackwell 處理器出現在上海某數據中心，NVDA 一度盤中跌近 3%，但最終收漲近 1%。</div>
+      </div>
+    </div>
+
+    <div class="event-grid" style="margin-top:16px;">
+      <div class="event-card primary">
+        <h4>🤖 AI 晶片股全面反彈（今日主線）</h4>
+        <ul>
+          <li>記憶體/儲存股受惠於 Kioxia AI-SSD 技術 Demo（說明固態硬碟助力 Nvidia AI 系統處理更大資料集）</li>
+          <li>JPMorgan 量化團隊：AI 股賣壓或已接近「第一階段」尾聲</li>
+          <li>SNDK RSI 在 Demo 前已跌至約 27，技術面超賣後強彈</li>
+          <li>MU、WDC、STX 同步漲 5% 以上</li>
+        </ul>
+      </div>
+      <div class="event-card purple">
+        <h4>🚀 Anthropic（ANT）IPO 後持續走強</h4>
+        <ul>
+          <li>11/19 IPO 定價 $83，開盤 $111.50（+34.3%）</li>
+          <li>本日再漲約 <strong>+11%</strong>，為上市後最大單日漲幅</li>
+          <li>Claude AI 的強勁需求支撐估值</li>
+          <li>AI 生成式應用敘事持續帶動市場情緒</li>
+        </ul>
+      </div>
+      <div class="event-card secondary">
+        <h4>📅 感恩節縮短交易日</h4>
+        <ul>
+          <li>11/26（週四）感恩節，NYSE &amp; Nasdaq 全日休市</li>
+          <li>11/27（週五）提前下午 1:00 ET 收盤</li>
+          <li>成交量較正常日偏低，但漲勢廣泛</li>
+          <li>全部 11 大 S&P 500 板塊均收漲</li>
+        </ul>
+      </div>
+      <div class="event-card warning">
+        <h4>⚠️ Nvidia Blackwell 晶片疑現上海</h4>
+        <ul>
+          <li>盤中媒體報導 Nvidia Blackwell 處理器出現在上海某數據中心</li>
+          <li>NVDA 一度盤中下跌近 3%，引發短暫市場擾動</li>
+          <li>最終收漲近 1%，化解利空，但美中科技出口管制仍為市場懸念</li>
+          <li>部分雲端業者警示：若出租算力給中國客戶，恐失去先進晶片存取權</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- MACRO -->
+  <div class="card">
+    <h2>宏觀環境</h2>
+    <div class="macro-grid">
+      <div class="macro-box">
+        <div class="label">聯準會基準利率（現行）</div>
+        <div class="value">3.75%–4.00%</div>
+        <div class="change down">12 月升息機率 ~99%</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">10 年期美債殖利率</div>
+        <div class="value down">4.94%</div>
+        <div class="change down">高位維持，升息預期支撐</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">PCE 通膨（10 月整體）</div>
+        <div class="value down">3.8%</div>
+        <div class="change down">核心 PCE +3.3% YoY</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">美國 Q3 GDP（修正值）</div>
+        <div class="value up">+4.3%（年化）</div>
+        <div class="change up">前值估計 +3.4%，大幅上修</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">S&amp;P 500 週累計</div>
+        <div class="value up">+5.6%</div>
+        <div class="change up">2025/4 以來最佳單週</div>
+      </div>
+      <div class="macro-box">
+        <div class="label">S&amp;P 500 月累計</div>
+        <div class="value down">-3.7%</div>
+        <div class="change">11 月仍為負報酬</div>
+      </div>
+    </div>
+
+    <h3>聯準會動態</h3>
+    <p style="font-size:0.9rem;line-height:1.7;color:#374151;">
+      Warsh 主席在 10 月 28 日 FOMC 以 10-2 表決維持利率於 3.75%–4.00%（Fed Governor Lisa Cook 及 Cleveland Fed 主席 Beth Hammack 均投票支持立即升息）。截至 11 月 26 日，市場定價 <strong>12 月 9 日 FOMC 升息 25 基點（至 4.00%–4.25%）機率接近 99%</strong>。聯準會已於週末進入議前靜默期（blackout period）。2027 年中前市場定價累計升息約 71 基點，整體鷹派。
+    </p>
+
+    <h3>PCE 通膨 &amp; GDP 數據</h3>
+    <table class="stock-table" style="margin-top:10px;">
+      <thead>
+        <tr><th>數據</th><th>發布日期</th><th>結果</th><th>說明</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PCE 通膨（10 月，整體）</td>
+          <td>感恩節前公布</td>
+          <td class="down">+3.8% YoY</td>
+          <td>遠高於 Fed 2% 目標；鎖定 12 月升息</td>
+        </tr>
+        <tr>
+          <td>核心 PCE（10 月）</td>
+          <td>感恩節前公布</td>
+          <td class="down">+3.3% YoY / +0.3% MoM</td>
+          <td>較 9 月 3.1% 加速，Fed 最關注指標</td>
+        </tr>
+        <tr>
+          <td>Q3 GDP（修正值）</td>
+          <td>感恩節前公布</td>
+          <td class="up">+4.3%（年化）</td>
+          <td>前估值 +3.4%，大幅上修；顯示經濟強勁</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- NOTABLE STOCKS -->
+  <div class="card">
+    <h2>重要個股與板塊動態</h2>
+
+    <h3>當日重要個股漲跌</h3>
+    <table class="stock-table">
+      <thead>
+        <tr><th>股票</th><th>漲跌幅</th><th>催化劑</th><th>板塊</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>SanDisk（SNDK）</strong></td>
+          <td class="up">+15.96%</td>
+          <td>Kioxia AI-SSD Demo；RSI 超賣反彈；S&P 500 當日最強</td>
+          <td><span class="tag chip">半導體/儲存</span></td>
+        </tr>
+        <tr>
+          <td><strong>Micron Technology（MU）</strong></td>
+          <td class="up">+7.60%</td>
+          <td>AI 記憶體需求預期；2027 年供給偏緊預期</td>
+          <td><span class="tag chip">半導體</span></td>
+        </tr>
+        <tr>
+          <td><strong>Marvell Technology（MRVL）</strong></td>
+          <td class="up">+7.34%</td>
+          <td>AI/資料中心晶片需求；SOX 領漲</td>
+          <td><span class="tag chip">半導體</span></td>
+        </tr>
+        <tr>
+          <td><strong>Anthropic（ANT）</strong></td>
+          <td class="up">約 +11%</td>
+          <td>上市第 8 交易日創最大單日漲幅；Claude AI 需求強勁</td>
+          <td><span class="tag ipo">AI/IPO</span></td>
+        </tr>
+        <tr>
+          <td><strong>Tesla（TSLA）</strong></td>
+          <td class="up">+5.22%</td>
+          <td>AI/科技股整體情緒帶動；自駕/AI 敘事；傳購併傳言</td>
+          <td><span class="tag ev">EV/科技</span></td>
+        </tr>
+        <tr>
+          <td><strong>AMD</strong></td>
+          <td class="up">+4.56%</td>
+          <td>儘管 Erste Group 有估值下調，仍跟隨晶片股強彈</td>
+          <td><span class="tag chip">半導體</span></td>
+        </tr>
+        <tr>
+          <td><strong>Western Digital（WDC）</strong></td>
+          <td class="up">+5%+</td>
+          <td>儲存股全面反彈；SNDK 效應外溢</td>
+          <td><span class="tag chip">儲存</span></td>
+        </tr>
+        <tr>
+          <td><strong>Seagate（STX）</strong></td>
+          <td class="up">+5%+</td>
+          <td>同上</td>
+          <td><span class="tag chip">儲存</span></td>
+        </tr>
+        <tr>
+          <td><strong>Amazon（AMZN）</strong></td>
+          <td class="up">+3.96%</td>
+          <td>AI 情緒整體改善；AWS 雲端算力受益</td>
+          <td><span class="tag ai">科技/雲端</span></td>
+        </tr>
+        <tr>
+          <td><strong>Meta Platforms（META）</strong></td>
+          <td class="up">+3.13%</td>
+          <td>科技/AI 板塊廣泛反彈</td>
+          <td><span class="tag ai">科技/AI</span></td>
+        </tr>
+        <tr>
+          <td><strong>Nvidia（NVDA）</strong></td>
+          <td class="up">+約 1%</td>
+          <td>盤中多數時間疲弱；上海 Blackwell 晶片報導引盤中跌近 3%，最終收復</td>
+          <td><span class="tag chip">半導體/AI</span></td>
+        </tr>
+        <tr>
+          <td><strong>Vertex Pharmaceuticals（VRTX）</strong></td>
+          <td class="down">下跌</td>
+          <td>FDA 延長實驗性腎臟藥物審查期限；盤前即下跌</td>
+          <td><span class="tag pharma">生技/藥品</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>板塊表現總結（所有 11 大板塊全數收漲）</h3>
+    <table class="stock-table" style="margin-top:10px;">
+      <thead>
+        <tr><th>板塊</th><th>漲幅</th><th>主要驅動</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>資訊科技（最強）</td><td class="up">約 +2.80%；SOX +4.7%</td><td>SNDK +16%、MU +7.6%、MRVL +7.3%、AMD +4.6%</td></tr>
+        <tr><td>消費科技 / EV</td><td class="up">強勢</td><td>Tesla +5.2%；自駕 AI 敘事</td></tr>
+        <tr><td>科技大型股</td><td class="up">廣泛上漲</td><td>AMZN +4%、META +3%；AI 情緒改善</td></tr>
+        <tr><td>能源</td><td class="up">+約 1.26%</td><td>跟隨大盤上行</td></tr>
+        <tr><td>金融</td><td class="up">+約 1.15%</td><td>升息預期支撐銀行板塊</td></tr>
+        <tr><td>公用事業 / 醫療</td><td class="up">+約 0.28%（最弱但仍正）</td><td>Vertex FDA 延期打壓醫療板塊</td></tr>
+      </tbody>
+    </table>
+
+    <h3>市場廣度</h3>
+    <div class="breadth">
+      <div class="breadth-box up-box">
+        <span class="num up">3,853</span>
+        上漲家數
+      </div>
+      <div class="breadth-box down-box">
+        <span class="num down">1,102</span>
+        下跌家數
+      </div>
+    </div>
+    <p style="font-size:0.85rem;color:#6b7280;">ETF：QQQ（Nasdaq 100）+2.69%（各主要 ETF 領漲）；DIA（道瓊）+1.26%</p>
+  </div>
+
+  <!-- RISKS -->
+  <div class="card">
+    <h2>風險與不確定因素</h2>
+    <ul class="risk-list">
+      <li><strong>12 月升息幾成定局（~99% 機率）：</strong>PCE 通膨 3.8%（整體）/ 3.3%（核心）遠高於 2% 目標，Q3 GDP 大幅上修至 4.3% 顯示經濟過熱，12 月 9 日 FOMC 升息至 4.00%–4.25% 幾成定局。高利率環境對高估值成長股估值形成持續壓力，高本益比 AI 股最為脆弱。2027 年中前市場定價累計升息 71 基點，升息路徑長而陡。</li>
+      <li><strong>AI 股反彈恐為技術性逃命波：</strong>JPMorgan 分析師稱賣壓或進入「第二階段」。本週反彈帶有超賣反彈特徵，核心問題（AI 資本支出是否可持續、企業 ROI 何時兌現）尚未解決。SanDisk 仍較 6 月高峰低逾 75%；Nvidia 較 11 月初高峰仍低逾 40%。</li>
+      <li><strong>川普政治介入科技業的隱患：</strong>川普直接介入 Nvidia 董事會並促成黃仁勳復職，此舉提升市場短期情緒，但也顯示政治風險已延伸至個股層面；未來若政策轉向，同樣可成為股市壓力來源。川普持有 Nvidia 股票的利益衝突問題仍存在爭議。</li>
+      <li><strong>中美科技脫鉤加速：</strong>Nvidia Blackwell 晶片疑現上海的報導觸發盤中波動，顯示出口管制執行力道與市場心理之間的高度敏感。晶片供應商警告雲端業者，若出租算力給中國客戶恐失去先進晶片存取，影響 AWS、Azure 等業者的商業模式。</li>
+      <li><strong>月度動能仍為負值：</strong>S&P 500 11 月仍累跌 3.7%，Nasdaq 累跌 5.1%。月底資金再平衡（rebalancing）和指數調整可能帶來額外波動，尤其在 11 月 28 日月末最後交易日。</li>
+      <li><strong>通膨持續高企 / 能源價格風險：</strong>先前伊朗衝突帶動的能源通膨尚未完全消散，10 年期殖利率達 4.94%，若後續通膨數據再度超預期（如 11 月 CPI），升息節奏可能進一步加速，對市場估值形成更大壓力。</li>
+    </ul>
+  </div>
+
+  <!-- SOURCES -->
+  <div class="card">
+    <h2>資料來源</h2>
+    <p class="source-category">每日市場收盤報告</p>
+    <ul class="sources">
+      <li><a href="https://theweekendspread.substack.com/p/the-close-friday-november-27-2026" target="_blank">The Weekend Spread — The Close: Friday, November 27, 2026</a></li>
+      <li><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html" target="_blank">Yahoo Finance — Markets News Nov. 27, 2026: Major Indexes Surge as AI Stocks Rally</a></li>
+      <li><a href="https://cappnotes.substack.com/p/closing-look-friday-november-27-2026" target="_blank">Capp Notes — Closing Look: Friday, November 27, 2026</a></li>
+      <li><a href="https://swingfolio.com/daily/us/2026-11-27/afternoon" target="_blank">Swingfolio — US Close Nov 27, 2026: S&amp;P 500 +1.60%, SNDK +15.96%</a></li>
+      <li><a href="https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026" target="_blank">The Company Chronicle — Stocks close: S&amp;P 500 +1.6%, Nasdaq +2.3% (half-day)</a></li>
+      <li><a href="https://www.ibtimes.com.au/russell-2000-leads-us-market-rally-1870915" target="_blank">IBTimes AU — Russell 2000 Jumps 1.71% to 2,750.30</a></li>
+      <li><a href="https://businessupturn.com/usa/money/us-markets/us-stocks-rally-to-close-out-the-week-as-nasdaq-leads-friday-surge/" target="_blank">Business Upturn — US Stocks Rally to Close Out the Week as Nasdaq Leads</a></li>
+      <li><a href="https://wisevoter.com/world/us/2026/11/28/dow-closes-50774-holiday-week-rally" target="_blank">Wisevoter — Dow Climbs 1.2% to 50,774.94 Ahead of Rate Hike</a></li>
+      <li><a href="https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026" target="_blank">Current Logic — Stock Market Nov 27, 2026: Chips Lead, All Sectors Rise</a></li>
+      <li><a href="https://www.alainguillot.com/stock-market-recap-november-27-2026/" target="_blank">Alain Guillot — Stock Market Recap Nov 27, 2026: Wall Street Rallies as AI Stocks Recover</a></li>
+      <li><a href="https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/" target="_blank">Vista PG — Weekly Market Summary: Thanksgiving Week Ending November 27, 2026</a></li>
+    </ul>
+
+    <p class="source-category">Nvidia CEO 復職 / 市場背景事件</p>
+    <ul class="sources">
+      <li><a href="https://edition.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia" target="_blank">CNN — Jensen Huang Reinstated as CEO of Nvidia (Nov 23)</a></li>
+      <li><a href="https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html" target="_blank">CNBC — Anthropic &amp; Nvidia Shares After Huang Reinstatement</a></li>
+      <li><a href="https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833" target="_blank">NBC News — Stocks rebound from AI tech selloff after Nvidia</a></li>
+      <li><a href="https://www.axios.com/2026/11/24/trump-stocks-nvidia-board" target="_blank">Axios — Trump's Role in the Nvidia Board Decision</a></li>
+    </ul>
+
+    <p class="source-category">Anthropic（ANT）IPO</p>
+    <ul class="sources">
+      <li><a href="https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/" target="_blank">TechRepublic — Anthropic IPO Nasdaq Trading Debut</a></li>
+      <li><a href="https://foxbusiness.com/markets/anthropic-begins-trading-nasdaq-record-breaking-ipo" target="_blank">Fox Business — Anthropic Begins Trading on Nasdaq in Record-Breaking IPO</a></li>
+      <li><a href="https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo" target="_blank">Al Jazeera — Anthropic Starts Trading After Blockbuster IPO</a></li>
+    </ul>
+
+    <p class="source-category">AI 晶片股 / SanDisk 相關</p>
+    <ul class="sources">
+      <li><a href="https://www.tradingview.com/news/gurufocus:0faeff0c2094b:0-ai-chip-stocks-roar-back-sandisk-and-micron-lead-the-rally/" target="_blank">TradingView / GuruFocus — AI Chip Stocks Roar Back: SanDisk and Micron Lead</a></li>
+      <li><a href="https://www.benzinga.com/markets/tech/26/11/63674985/why-is-sandisk-stock-jumping-after-ai-chip-selloff" target="_blank">Benzinga — Why Is SanDisk Stock Jumping After AI Chip Selloff?</a></li>
+      <li><a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262325526-chip-stocks-rally-sandisk-up-over-10pct-jpmorgan-sees-first-phase-of-ai-selloff-nearing-end-tradingkey" target="_blank">TradingKey — Chip Stocks Surge, JPMorgan Says AI Selloff Nearing End of First Phase</a></li>
+      <li><a href="https://www.tradingview.com/news/stocktwits:73927a098094b:0-sndk-mu-wdc-other-memory-stocks-rally-as-investors-return-to-beaten-down-ai-names/" target="_blank">TradingView / Stocktwits — SNDK, MU, WDC Memory Stocks Rally</a></li>
+    </ul>
+
+    <p class="source-category">聯準會 / 總體經濟</p>
+    <ul class="sources">
+      <li><a href="https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/" target="_blank">247 Wall St — Fed Enters Blackout Period; December Rate Hike 100% Priced In</a></li>
+      <li><a href="https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104" target="_blank">Investing.com — Sticky PCE Locks In December Fed Rate Hike</a></li>
+      <li><a href="https://finance.biggo.com/news/c913bd25-f712-4e11-bbb3-4375fb9a3692" target="_blank">BigGo Finance — GDP Q3 Revised Up, Rate Hike Probability</a></li>
+      <li><a href="https://www.axios.com/2026/10/28/fed-warsh-interest-rates-cook" target="_blank">Axios — Fed Leaves Rates Steady as Governor Cook Dissents (Oct 28 FOMC)</a></li>
+    </ul>
+
+    <p class="source-category">假期市場 / 綜合</p>
+    <ul class="sources">
+      <li><a href="https://unusualwhales.com/news/premarket-brief-stocks-rebound-thanksgiving-vertex-2026-11-27" target="_blank">Unusual Whales — Pre-Market Brief: Thanksgiving Black Friday, Nov 27</a></li>
+      <li><a href="https://www.tradingview.com/news/benzinga:7f0e06458094b:0-is-the-stock-market-open-on-thanksgiving-2026-here-s-when-trading-resumes-on-black-friday/" target="_blank">TradingView / Benzinga — Is the Stock Market Open on Thanksgiving 2026?</a></li>
+      <li><a href="https://x.com/marketsday/status/2126524114873794954" target="_blank">Markets Today on X — United States Stock Market Closing Update</a></li>
+      <li><a href="https://gainbot.ai/brief/2026-11-27" target="_blank">GainBot — Daily Market Brief: November 27, 2026</a></li>
+    </ul>
+  </div>
+
+  <footer>由 Claude evidence-researcher agent 自動搜索驗證 · 2026-11-29 生成 | 僅供參考，非投資建議</footer>
+</div>
+</body>
+</html>
