@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美股新聞簡報 — 2026-12-04</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f4f6f9; color: #1a1a2e; padding: 32px 16px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%); color: #fff; border-radius: 12px; padding: 32px 36px; margin-bottom: 28px; }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+    header .subtitle { font-size: 0.95rem; opacity: 0.75; }
+    .card { background: #fff; border-radius: 10px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+    h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; color: #0f3460; }
+    h3 { font-size: 0.95rem; font-weight: 700; margin: 16px 0 8px; color: #374151; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th { text-align: left; padding: 10px 14px; background: #f0f4ff; color: #0f3460; font-weight: 600; border-bottom: 2px solid #dce3f5; }
+    td { padding: 10px 14px; border-bottom: 1px solid #eef0f5; }
+    .up { color: #16a34a; font-weight: 600; }
+    .down { color: #dc2626; font-weight: 600; }
+    .neutral { color: #6b7280; font-weight: 600; }
+    .event-list { list-style: none; }
+    .event-list li { padding: 10px 14px; margin-bottom: 10px; background: #f8faff; border-left: 3px solid #3b82f6; border-radius: 4px; font-size: 0.9rem; line-height: 1.6; }
+    .event-list li strong { color: #0f3460; }
+    .risk-list { list-style: none; }
+    .risk-list li { padding: 10px 14px; margin-bottom: 8px; background: #fff5f5; border-left: 3px solid #f87171; border-radius: 4px; font-size: 0.9rem; line-height: 1.5; }
+    .movers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .mover-card { background: #f8faff; border-radius: 8px; padding: 14px; }
+    .mover-card.losers { background: #fff5f5; }
+    .mover-card h4 { font-size: 0.85rem; font-weight: 700; margin-bottom: 8px; color: #374151; text-transform: uppercase; letter-spacing: 0.05em; }
+    .mover-item { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.88rem; }
+    .mover-item:last-child { border-bottom: none; }
+    .macro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .macro-item { background: #f8faff; border-radius: 8px; padding: 14px; font-size: 0.88rem; line-height: 1.6; }
+    .macro-item h4 { font-size: 0.85rem; font-weight: 700; margin-bottom: 6px; color: #0f3460; text-transform: uppercase; letter-spacing: 0.04em; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; margin-left: 6px; }
+    .badge-red { background: #fee2e2; color: #b91c1c; }
+    .badge-green { background: #dcfce7; color: #15803d; }
+    .badge-yellow { background: #fef9c3; color: #854d0e; }
+    .sources { font-size: 0.82rem; color: #6b7280; }
+    .sources a { color: #0f3460; text-decoration: none; }
+    .sources a:hover { text-decoration: underline; }
+    .sources li { margin-bottom: 6px; }
+    .weekly-row { background: #f0f4ff; }
+    footer { text-align: center; font-size: 0.8rem; color: #9ca3af; margin-top: 32px; padding-top: 20px; border-top: 1px solid #e5e7eb; }
+    @media (max-width: 600px) {
+      .movers-grid, .macro-grid { grid-template-columns: 1fr; }
+      header { padding: 24px 20px; }
+      .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>美股新聞簡報</h1>
+    <div class="subtitle">2026年12月4日（週五）| 由 Claude Routine 自動生成</div>
+  </header>
+
+  <!-- INDEX TABLE -->
+  <div class="card">
+    <h2>主要指數收盤</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>指數</th>
+          <th>收盤點位</th>
+          <th>漲跌點</th>
+          <th>漲跌幅（日）</th>
+          <th>漲跌幅（週）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>道瓊工業平均指數</td>
+          <td>50,760.79</td>
+          <td class="down">▼ 396.08</td>
+          <td class="down">−0.77%</td>
+          <td class="down">−0.03%</td>
+        </tr>
+        <tr>
+          <td>S&amp;P 500</td>
+          <td>7,297.07</td>
+          <td class="down">▼ 108.91</td>
+          <td class="down">−1.47%</td>
+          <td class="neutral">−0.01%</td>
+        </tr>
+        <tr>
+          <td>那斯達克綜合指數</td>
+          <td>24,186.78</td>
+          <td class="down">▼ 586.24</td>
+          <td class="down">−2.37%</td>
+          <td class="up">+0.24%</td>
+        </tr>
+        <tr>
+          <td>那斯達克100（QQQ）</td>
+          <td>—</td>
+          <td class="down">—</td>
+          <td class="down">約 −2.6%</td>
+          <td class="up">+0.53%</td>
+        </tr>
+        <tr>
+          <td>羅素 2000</td>
+          <td>2,772.90</td>
+          <td class="down">▼ 約 5.8</td>
+          <td class="down">−0.21%</td>
+          <td class="up">週漲最佳</td>
+        </tr>
+        <tr>
+          <td>費城半導體指數（SOX）</td>
+          <td>—</td>
+          <td class="down">—</td>
+          <td class="down">−6.40%</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:12px; font-size:0.82rem; color:#6b7280;">S&amp;P 500 年初至今漲幅約 +6.6%，較10月6日歷史高點 7,818.93 低約 6.7%。</p>
+  </div>
+
+  <!-- KEY EVENTS -->
+  <div class="card">
+    <h2>重大市場事件與催化劑</h2>
+    <ul class="event-list">
+      <li>
+        <strong>輝達（Nvidia, NVDA）10-Q 財報延遲申報 <span class="badge badge-red">重大利空</span></strong><br/>
+        Semafor率先報導，Nvidia 預計錯過Q3季報（10-Q）提交美國證管會（SEC）的截止日（12月4日），原因未予披露。消息距 CEO 黃仁勳前一天赴國會作證僅一天，兩黨議員對其與一名據稱具中國情報關聯女性的私人關係提出批評。NVDA 股價當日大跌 7.81%，拖累整個 AI 半導體板塊。
+      </li>
+      <li>
+        <strong>OpenAI 營收低於內部目標 <span class="badge badge-red">AI題材降溫</span></strong><br/>
+        《華爾街日報》報導：截至11月底，OpenAI 年化營收約 500億美元，與兩個月前幾乎持平，較其內部第四季目標低約20%。消息加劇市場對 AI 題材估值合理性的質疑，拖累整個 AI 基礎建設板塊。
+      </li>
+      <li>
+        <strong>11月非農就業報告大幅遜色 <span class="badge badge-yellow">總經風險</span></strong><br/>
+        美國勞工統計局公布11月非農就業人數為 −6,000（實際），大幅遜於市場預期的 +88,000～+92,000。失業率微降至 4.0%（前值 4.1%），但主因為勞動參與率下滑至 61.8%。平均時薪月增 0.2%、年增 3.0%至 $38.10/小時。前兩月數據合計下修 −78,000。
+      </li>
+      <li>
+        <strong>比特幣跌破 $50,000 <span class="badge badge-red">加密市場</span></strong><br/>
+        受 AI 科技股賣壓蔓延及量子加密警告影響，比特幣跌破5萬美元整數關口，與大型科技股走勢同步下行。
+      </li>
+    </ul>
+  </div>
+
+  <!-- MACRO -->
+  <div class="card">
+    <h2>宏觀因素</h2>
+    <div class="macro-grid">
+      <div class="macro-item">
+        <h4>聯準會（Fed）動態</h4>
+        Fed 12月8-9日 FOMC 會議即將召開（本週稍後）。市場定價顯示升息 25 基點概率達 87～94.6%，將使聯邦基金利率目標區間達到 4.00%～4.25%。弱於預期的就業報告削減了2027年進一步升息預期，但未改變12月升息共識。Fed 主席 Kevin Warsh 將於聲明後召開記者會。
+      </div>
+      <div class="macro-item">
+        <h4>美債殖利率</h4>
+        10年期公債殖利率當日下行約 5 個基點至約 5.00%～5.01%，就業數據疲弱引發避險需求。下週 11月 CPI 數據發布，市場共識預期整體 CPI 年增 3.7%、核心 CPI 年增 2.9%。
+      </div>
+      <div class="macro-item">
+        <h4>地緣政治</h4>
+        當日無重大新發地緣政治事件。伊朗核談判停滯背景持續影響中小型股情緒。當日市場賣壓主要由 AI 相關企業新聞驅動，而非地緣政治。
+      </div>
+      <div class="macro-item">
+        <h4>SEC 執法</h4>
+        SEC 對 Freedom Holding Corp. 及其 CEO 提起欺詐指控，該股當日下跌；另 Nvidia 10-Q 申報延遲也引發 SEC 相關關注。
+      </div>
+    </div>
+  </div>
+
+  <!-- MOVERS -->
+  <div class="card">
+    <h2>重要個股與板塊動態</h2>
+    <div class="movers-grid">
+      <div class="mover-card losers">
+        <h4>主要下跌</h4>
+        <div class="mover-item"><span>Cerebras Systems</span> <span class="down">約 −17.7%</span></div>
+        <div class="mover-item"><span>Genmab (GMAB)</span> <span class="down">超 −12%</span></div>
+        <div class="mover-item"><span>CoreWeave (CRWV)</span> <span class="down">−12.23%</span></div>
+        <div class="mover-item"><span>Oracle (ORCL)</span> <span class="down">−9.44%</span></div>
+        <div class="mover-item"><span>AMD</span> <span class="down">−8.01%</span></div>
+        <div class="mover-item"><span>Broadcom (AVGO)</span> <span class="down">−7.82%</span></div>
+        <div class="mover-item"><span>Nvidia (NVDA)</span> <span class="down">−7.81%</span></div>
+        <div class="mover-item"><span>Microsoft (MSFT)</span> <span class="down">−3.66%</span></div>
+      </div>
+      <div class="mover-card">
+        <h4>主要上漲</h4>
+        <div class="mover-item"><span>Ulta Beauty (ULTA)</span> <span class="up">S&amp;P 500 漲幅最大（季報超預期）</span></div>
+        <div class="mover-item"><span>Fortinet (FTNT)</span> <span class="up">Scotiabank 升評</span></div>
+        <div class="mover-item"><span>Akamai (AKAM)</span> <span class="up">HSBC 升評</span></div>
+        <div class="mover-item"><span>Cheniere Energy (LNG)</span> <span class="up">盤後 +4.7%（加入 S&amp;P 500 季度調整）</span></div>
+        <div class="mover-item"><span>Roivant Sciences</span> <span class="up">加入 S&amp;P 500 季度調整</span></div>
+      </div>
+    </div>
+    <p style="margin-top:12px; font-size:0.85rem; color:#374151;">
+      <strong>板塊：</strong>費城半導體指數（SOX）當日跌幅 −6.40%，為表現最差板塊；Genmab 因監管申報延遲大跌；Oracle 跌至逾三年低點。S&amp;P 500 內部市場寬度（breadth）相對健康，漲家數多於跌家數，主要指數跌幅由少數大型科技股拖累。
+    </p>
+  </div>
+
+  <!-- RISKS -->
+  <div class="card">
+    <h2>風險與不確定因素</h2>
+    <ul class="risk-list">
+      <li><strong>AI 獲利兌現疑慮：</strong>OpenAI 營收低於預期，加上 Nvidia 財報申報延遲，市場對 AI 資本支出回報率的疑慮升溫，可能持續對半導體及 AI 基礎建設股形成壓力。</li>
+      <li><strong>就業市場惡化：</strong>11月非農 −6,000 大幅遜色，若下月數據持續疲弱，可能加劇經濟衰退預期，與聯準會升息路徑形成衝突。</li>
+      <li><strong>聯準會升息疊加弱就業：</strong>預期中的 12月升息 25 基點恰逢就業市場轉弱，政策路徑的不確定性可能在下週 FOMC 後擴大市場波動。</li>
+      <li><strong>下週關鍵數據：</strong>11月 CPI（預期整體 3.7% YoY）及 FOMC 決議將是下週最大市場催化劑，任何超預期通膨數據將重燃升息疑慮。</li>
+      <li><strong>量子加密與加密貨幣風險：</strong>NSA/CISA 量子加密警告對加密資產情緒形成額外利空，比特幣跌破 $50,000 後的技術面支撐受到關注。</li>
+    </ul>
+  </div>
+
+  <!-- SOURCES -->
+  <div class="card">
+    <h2>資料來源</h2>
+    <ul class="sources">
+      <li><a href="https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html" target="_blank">How major US stock indexes fared Friday 12/4/2026 — Yahoo Finance</a></li>
+      <li><a href="https://portfolio-terminal.com/markets/stock-market-close/december-4-2026" target="_blank">Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%) — portfolio-terminal.com</a></li>
+      <li><a href="https://swingfolio.com/daily/us/2026-12-04/afternoon" target="_blank">US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81% — swingfolio.com</a></li>
+      <li><a href="https://ceoeconomy.com/article/nyse-market-close-2026-12-04" target="_blank">S&P 500 drops 1.47% as Nasdaq falls 2.37% and chip stocks tumble — ceoeconomy.com</a></li>
+      <li><a href="https://globicus.com/daily-markets-2026-12-04/" target="_blank">Markets on December 4, 2026 — Globicus</a></li>
+      <li><a href="https://www.stl.news/stock-market-closing-report-december-4-2026/" target="_blank">Stock Market Closing Report — STL News</a></li>
+      <li><a href="https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04" target="_blank">US stocks plunge as AI sell-off wipes out the week's gains — N環球新聞</a></li>
+      <li><a href="https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html" target="_blank">Stocks Plummet as OpenAI and Nvidia Drag the Market — Yahoo Finance</a></li>
+      <li><a href="https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04" target="_blank">Nvidia leads AI sell-off as QQQ falls 2.6% on filing delay — Unusual Whales</a></li>
+      <li><a href="https://beinsure.com/news/nasdaq-composite-falls-2-as-nvidia-filing-delay-and-openai-revenue-fears-hit-ai-stocks/" target="_blank">Nasdaq Composite falls 2% as Nvidia filing delay and OpenAI revenue fears hit AI stocks — beinsure.com</a></li>
+      <li><a href="https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819" target="_blank">Nvidia Stock Plunges Nearly 8% on Report of Delayed SEC Filing — IBTimes AU</a></li>
+      <li><a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank">Employment Situation Summary November 2026 — BLS（美國勞工統計局）</a></li>
+      <li><a href="https://aroundprague.cz/en/news/us/november-jobs-report-us-lost-6-000-jobs-unemployment-dips-to-4-0" target="_blank">November Jobs Report: US Lost 6,000 Jobs, Unemployment Dips to 4.0% — AroundPrague</a></li>
+      <li><a href="https://primerates.com/november-payrolls-fall-6000-december-hike-odds-94-6-percent/" target="_blank">Payrolls Fall 6,000 in November as December Hike Odds Reach 94.6% — PrimeRates</a></li>
+      <li><a href="https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html" target="_blank">Fed rate hike seen next week, with two on tap in 2027 — Yahoo Finance</a></li>
+      <li><a href="https://chartinglens.com/blog/fed-rate-hike-december-2026" target="_blank">Fed Rate Hikes in December 2026 and January 2027 — ChartingLens</a></li>
+      <li><a href="https://www.chartmill.com/news/ACN/Chartmill-59522-SP-500-Top-Movers-Gainers-and-Losers-in-Dec-4-2026-US-Session" target="_blank">S&P 500 Top Movers: Gainers and Losers in Dec. 4, 2026 — Chartmill</a></li>
+      <li><a href="https://theweekendspread.substack.com/p/the-close-friday-december-4-2026" target="_blank">The Close: Friday, December 4, 2026 — The Weekend Spread (Substack)</a></li>
+      <li><a href="https://easternherald.com/market/sp-500-today-december-4-2026/" target="_blank">S&P 500 Today, Dec 4: Falls 1.5% to 7,297 as AI Stocks Slide — Eastern Herald</a></li>
+    </ul>
+  </div>
+
+  <footer>由 Claude evidence-researcher agent 自動搜索驗證 | 僅供參考，非投資建議</footer>
+</div>
+</body>
+</html>
