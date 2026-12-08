@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美股新聞簡報 — 2026-12-07</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f4f6f9; color: #1a1a2e; padding: 32px 16px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%); color: #fff; border-radius: 12px; padding: 32px 36px; margin-bottom: 28px; }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+    header .subtitle { font-size: 0.95rem; opacity: 0.75; }
+    .card { background: #fff; border-radius: 10px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+    h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; color: #0f3460; }
+    h3 { font-size: 0.98rem; font-weight: 600; margin: 16px 0 8px; color: #1a1a2e; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th { text-align: left; padding: 10px 14px; background: #f0f4ff; color: #0f3460; font-weight: 600; border-bottom: 2px solid #dce3f5; }
+    td { padding: 10px 14px; border-bottom: 1px solid #eef0f5; }
+    tr:last-child td { border-bottom: none; }
+    .up { color: #16a34a; font-weight: 600; }
+    .down { color: #dc2626; font-weight: 600; }
+    .neutral { color: #d97706; font-weight: 600; }
+    .event-list { list-style: none; }
+    .event-list li { padding: 12px 14px; margin-bottom: 10px; background: #f8faff; border-left: 3px solid #0f3460; border-radius: 4px; font-size: 0.9rem; line-height: 1.6; }
+    .event-list li strong { color: #0f3460; }
+    .risk-list { list-style: none; }
+    .risk-list li { padding: 10px 14px; margin-bottom: 8px; background: #fff5f5; border-left: 3px solid #f87171; border-radius: 4px; font-size: 0.9rem; line-height: 1.5; }
+    .stock-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+    .stock-chip { padding: 6px 12px; border-radius: 20px; font-size: 0.83rem; font-weight: 600; background: #fff0f0; color: #dc2626; border: 1px solid #fca5a5; }
+    .stock-chip.up { background: #f0fdf4; color: #16a34a; border: 1px solid #86efac; }
+    .summary-box { background: #f0f4ff; border-radius: 8px; padding: 16px 18px; margin-bottom: 14px; font-size: 0.9rem; line-height: 1.7; }
+    .sources { font-size: 0.82rem; color: #6b7280; }
+    .sources a { color: #0f3460; text-decoration: none; }
+    .sources a:hover { text-decoration: underline; }
+    .sources li { margin-bottom: 6px; list-style: none; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 0.75rem; font-weight: 600; margin-left: 6px; }
+    .badge-down { background: #fee2e2; color: #991b1b; }
+    .badge-up { background: #dcfce7; color: #166534; }
+    .vix-row { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 12px; }
+    .vix-item { background: #f8faff; border-radius: 8px; padding: 10px 16px; flex: 1; min-width: 140px; }
+    .vix-item .label { font-size: 0.75rem; color: #6b7280; margin-bottom: 4px; }
+    .vix-item .value { font-size: 1rem; font-weight: 700; }
+    footer { text-align: center; font-size: 0.8rem; color: #9ca3af; margin-top: 32px; padding-top: 20px; border-top: 1px solid #e5e7eb; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>美股新聞簡報</h1>
+    <div class="subtitle">2026-12-07（週一）| 由 Claude Routine 自動生成</div>
+  </header>
+
+  <!-- INDEX TABLE -->
+  <div class="card">
+    <h2>主要指數收盤</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>指數</th>
+          <th>收盤價</th>
+          <th>漲跌點</th>
+          <th>漲跌幅</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>道瓊工業 (DJIA)</strong></td>
+          <td>50,420.61</td>
+          <td class="down">▼ 340.18</td>
+          <td class="down">-0.67%</td>
+        </tr>
+        <tr>
+          <td><strong>S&amp;P 500</strong></td>
+          <td>7,222.54</td>
+          <td class="down">▼ 74.53</td>
+          <td class="down">-1.02%</td>
+        </tr>
+        <tr>
+          <td><strong>Nasdaq 綜合</strong></td>
+          <td>23,826.04</td>
+          <td class="down">▼ 360.74</td>
+          <td class="down">-1.49%</td>
+        </tr>
+        <tr>
+          <td><strong>Russell 2000</strong></td>
+          <td>2,725.26</td>
+          <td class="down">▼ 47.65</td>
+          <td class="down">-1.72%</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="vix-row">
+      <div class="vix-item">
+        <div class="label">恐慌指數 VIX</div>
+        <div class="value down">23.26 <span style="font-size:0.8rem;font-weight:400">+7.34%</span></div>
+      </div>
+      <div class="vix-item">
+        <div class="label">10 年期公債殖利率</div>
+        <div class="value neutral">5.02%</div>
+      </div>
+      <div class="vix-item">
+        <div class="label">2 年期公債殖利率</div>
+        <div class="value neutral">4.81%</div>
+      </div>
+      <div class="vix-item">
+        <div class="label">30 年期公債殖利率</div>
+        <div class="value neutral">5.38%</div>
+      </div>
+    </div>
+    <p style="font-size:0.78rem;color:#9ca3af;margin-top:10px">與上週五（12/4）收盤相比：道瓊 50,760.79 → S&P 500 7,297.07 → Nasdaq 24,186.78</p>
+  </div>
+
+  <!-- KEY EVENTS -->
+  <div class="card">
+    <h2>重大市場事件</h2>
+    <div class="summary-box">
+      週一美股全面下跌，科技股與半導體類股領跌。特斯拉（Tesla）暴跌逾 10%，拖累 Nasdaq 重挫 1.49%。市場普遍謹慎觀望本週三（12/9）聯準會（Fed）的利率決策。
+    </div>
+    <ul class="event-list">
+      <li>
+        <strong>🚗 Tesla (TSLA) 崩跌 10.36%：</strong>
+        特斯拉與 SpaceX 的合併談判傳出破裂，市場此前對「馬斯克帝國合併」抱有高度期待，消息落空後 TSLA 大幅回落。SpaceX 私有股份亦同步下挫。
+      </li>
+      <li>
+        <strong>💻 Nvidia (NVDA) 下跌 5.72%：</strong>
+        有報導指 OpenAI 營收成長趨緩，加上美國司法部（DoJ）仍在調查 Nvidia 的市場壟斷問題，晶片股普遍承壓，帶動半導體板塊走軟。
+      </li>
+      <li>
+        <strong>🏦 聯準會利率決策前夕觀望情緒濃厚：</strong>
+        本週三聯準會將公布利率決策，市場擔憂 Fed 可能釋放「長期維持高利率」訊號，10 年期公債殖利率維持在 5.02% 高位。
+      </li>
+      <li>
+        <strong>🗣️ 川普呼籲 Fed 大幅降息：</strong>
+        美國前總統、候任總統川普（Trump）公開呼籲聯準會進行「超大幅度」降息（a "giant" rate cut），惟此言論對市場提振有限，各主要指數仍收低。
+      </li>
+      <li>
+        <strong>📉 科技股全面走跌：</strong>
+        Russell 2000 跌幅達 1.72%，為當日跌幅最大的主要指數，顯示中小型股亦遭拋售。恐慌指數 VIX 單日跳升 7.34% 至 23.26，市場避險情緒升溫。
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTOR / STOCKS -->
+  <div class="card">
+    <h2>重要個股與板塊動態</h2>
+    <h3>重要個股表現</h3>
+    <div class="stock-row">
+      <span class="stock-chip">TSLA ▼ 10.36%</span>
+      <span class="stock-chip">NVDA ▼ 5.72%</span>
+      <span class="stock-chip">科技類股 整體走低</span>
+      <span class="stock-chip">半導體板塊 承壓</span>
+    </div>
+    <h3>板塊概況</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>板塊</th>
+          <th>表現</th>
+          <th>備註</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>科技（Technology）</td>
+          <td class="down">領跌</td>
+          <td>Tesla、Nvidia 拖累；AI 題材降溫</td>
+        </tr>
+        <tr>
+          <td>半導體（Semiconductors）</td>
+          <td class="down">顯著走低</td>
+          <td>Nvidia 10-Q 財報揭露 DoJ 調查</td>
+        </tr>
+        <tr>
+          <td>中小型股（Small Caps）</td>
+          <td class="down">-1.72%（Russell）</td>
+          <td>高殖利率環境持續壓制估值</td>
+        </tr>
+        <tr>
+          <td>防禦性板塊</td>
+          <td class="neutral">相對抗跌</td>
+          <td>公用事業、消費必需品跌幅較小</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- MACRO -->
+  <div class="card">
+    <h2>宏觀因素（聯準會、經濟數據、地緣政治）</h2>
+    <ul class="event-list">
+      <li>
+        <strong>聯準會（Fed）動態：</strong>
+        本週三（12/9）聯準會將召開利率決策會議。市場擔憂 Fed 在公債殖利率居高不下（10年期 5.02%）的背景下，可能釋放「長期維持高利率」訊號，抑制成長股估值。
+      </li>
+      <li>
+        <strong>川普降息呼籲：</strong>
+        候任總統川普呼籲 Fed 進行「超大幅降息」，Fed 政策與行政當局立場分歧引發市場不確定性。
+      </li>
+      <li>
+        <strong>AI 商業化疑慮：</strong>
+        有報導指 OpenAI 核心訂閱服務的營收成長速度不如預期，市場對 AI 大規模貨幣化的信心出現動搖，拖累半導體與 AI 相關類股。
+      </li>
+      <li>
+        <strong>Tesla / SpaceX 合併案：</strong>
+        Tesla-SpaceX 合併談判傳出破局，馬斯克旗下企業的「帝國估值邏輯」受衝擊，拖累相關題材股整體走跌。
+      </li>
+    </ul>
+  </div>
+
+  <!-- RISKS -->
+  <div class="card">
+    <h2>風險與不確定因素</h2>
+    <ul class="risk-list">
+      <li>🔴 <strong>聯準會鷹派風險：</strong>本週三 Fed 若維持鷹派立場或暗示 2027 年升息，科技股與高估值成長股面臨進一步拋售壓力。</li>
+      <li>🔴 <strong>AI 題材降溫：</strong>OpenAI 等 AI 旗艦公司若持續傳出商業化不如預期的消息，恐引爆半導體板塊更大規模修正。</li>
+      <li>🔴 <strong>Tesla 不確定性延續：</strong>SpaceX 合併案破局後，Tesla 基本面能否支撐目前估值，市場仍有疑慮。</li>
+      <li>🟡 <strong>高公債殖利率環境持續：</strong>10 年期殖利率維持 5% 以上，持續對中小型股及成長股造成估值壓力。</li>
+      <li>🟡 <strong>VIX 升溫：</strong>恐慌指數單日跳升逾 7%，顯示市場短期波動率上升，需留意選擇權市場異常波動。</li>
+      <li>🟡 <strong>政策不確定性：</strong>川普政府即將上任，Fed 獨立性議題及潛在關稅政策仍為市場尾端風險。</li>
+    </ul>
+  </div>
+
+  <!-- SOURCES -->
+  <div class="card">
+    <h2>資料來源</h2>
+    <ul class="sources">
+      <li>📰 <a href="https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html" target="_blank">CNBC — Stock market news for Dec. 7, 2026 (Live Updates)</a></li>
+      <li>📰 <a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html" target="_blank">Yahoo Finance — Stock Market News for Dec 7, 2026</a></li>
+      <li>📰 <a href="https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/" target="_blank">The Library — Closing Report: Nasdaq Falls 1.5% as Tesla and Chipmakers Slide Ahead of the Fed (Dec 7, 2026)</a></li>
+      <li>📊 <a href="https://swingfolio.com/daily/us/2026-12-07/afternoon" target="_blank">Swingfolio — US Close Dec 7, 2026: S&P 500 -1.02%, Tesla -10.36%</a></li>
+      <li>📰 <a href="https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07" target="_blank">Market Alleys — Closing Tape: Monday, December 7, 2026</a></li>
+      <li>📊 <a href="https://stockmarketwatch.com/digest/2026-12-07" target="_blank">Stock Market Watch — Market Digest: Monday, December 7, 2026</a></li>
+      <li>📰 <a href="https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q" target="_blank">Benzinga — Stock Market Today: Tesla Tumbles 10.7%, SpaceX Talks Collapse</a></li>
+      <li>📰 <a href="https://www.benzinga.com/markets/equities/26/12/63904945/stock-market-today-dow-sp-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus" target="_blank">Benzinga — Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut</a></li>
+      <li>📰 <a href="https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/" target="_blank">24/7 Wall St. — Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell</a></li>
+      <li>📰 <a href="https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-1-49-s-p-500-slips-1-02-as-nvidia" target="_blank">Around Prague — Why the Stock Market Fell Today: Nasdaq Drops 1.49%, S&P 500 Slips 1.02% as Nvidia and Tesla Slide</a></li>
+      <li>📰 <a href="https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-falls-1-43-prozent-at-midday-as-tech-leads-losses/70655659" target="_blank">Ad Hoc News — Russell 2000 Falls 1.43% at Midday as Tech Leads Losses</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    由 Claude evidence-researcher agent 自動搜索驗證 &nbsp;|&nbsp; 僅供參考，非投資建議<br>
+    資料日期：2026-12-07 &nbsp;|&nbsp; 生成時間：2026-12-08
+  </footer>
+
+</div>
+</body>
+</html>
