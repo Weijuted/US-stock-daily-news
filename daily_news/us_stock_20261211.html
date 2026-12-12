@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美股新聞簡報 — 2026-12-11</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f4f6f9; color: #1a1a2e; padding: 32px 16px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%); color: #fff; border-radius: 12px; padding: 32px 36px; margin-bottom: 28px; }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+    header .subtitle { font-size: 0.95rem; opacity: 0.75; }
+    .card { background: #fff; border-radius: 10px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+    h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; color: #0f3460; }
+    h3 { font-size: 1rem; font-weight: 600; margin: 16px 0 8px; color: #16213e; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th { text-align: left; padding: 10px 14px; background: #f0f4ff; color: #0f3460; font-weight: 600; border-bottom: 2px solid #dce3f5; }
+    td { padding: 10px 14px; border-bottom: 1px solid #eef0f5; }
+    tr:last-child td { border-bottom: none; }
+    .up { color: #16a34a; font-weight: 600; }
+    .down { color: #dc2626; font-weight: 600; }
+    .neutral { color: #6b7280; font-weight: 600; }
+    .event-list { list-style: none; }
+    .event-list li { padding: 12px 14px; margin-bottom: 10px; background: #f8faff; border-left: 3px solid #3b82f6; border-radius: 4px; font-size: 0.9rem; line-height: 1.6; }
+    .event-list li strong { color: #0f3460; }
+    .risk-list { list-style: none; }
+    .risk-list li { padding: 10px 14px; margin-bottom: 8px; background: #fff5f5; border-left: 3px solid #f87171; border-radius: 4px; font-size: 0.9rem; line-height: 1.5; }
+    .stock-table td:first-child { font-weight: 600; }
+    .weekly-note { margin-top: 14px; padding: 12px 16px; background: #fff9e6; border-left: 3px solid #f59e0b; border-radius: 4px; font-size: 0.88rem; line-height: 1.6; color: #78350f; }
+    .summary-box { padding: 16px; background: #f0f4ff; border-radius: 8px; font-size: 0.9rem; line-height: 1.7; color: #1e3a5f; }
+    .sources { font-size: 0.82rem; color: #6b7280; }
+    .sources a { color: #0f3460; text-decoration: none; }
+    .sources a:hover { text-decoration: underline; }
+    .sources li { margin-bottom: 6px; padding-left: 4px; }
+    .sources-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+    @media (max-width: 600px) { .sources-cols { grid-template-columns: 1fr; } }
+    footer { text-align: center; font-size: 0.8rem; color: #9ca3af; margin-top: 32px; padding-top: 20px; border-top: 1px solid #e5e7eb; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>美股新聞簡報</h1>
+    <div class="subtitle">2026年12月11日（週五）| 由 Claude Routine 自動生成</div>
+  </header>
+
+  <!-- INDEX TABLE -->
+  <div class="card">
+    <h2>主要指數收盤（2026-12-11）</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>指數</th>
+          <th>收盤點位</th>
+          <th>漲跌點數</th>
+          <th>漲跌幅</th>
+          <th>本週累計</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>道瓊工業 (DJIA)</td>
+          <td>48,993.88</td>
+          <td class="down">▼ 154.71</td>
+          <td class="down">-0.31%</td>
+          <td class="down">-3.5%</td>
+        </tr>
+        <tr>
+          <td>標普500 (S&P 500)</td>
+          <td>7,066.16</td>
+          <td class="up">▲ 19.59</td>
+          <td class="up">+0.28%</td>
+          <td class="down">-3.2%</td>
+        </tr>
+        <tr>
+          <td>納斯達克 (Nasdaq)</td>
+          <td>23,587.96</td>
+          <td class="up">▲ 253.62</td>
+          <td class="up">+1.09%</td>
+          <td class="down">-2.5%</td>
+        </tr>
+        <tr>
+          <td>羅素2000 (Russell 2000)</td>
+          <td>2,646.16</td>
+          <td class="down">▼ ~7.00</td>
+          <td class="down">-0.26%</td>
+          <td class="down">-4.6%</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="weekly-note">
+      ⚠️ <strong>本週回顧：</strong>各指數週線全面收跌，道瓊單週下跌 1,766.91點（-3.5%），為近期最大單週跌幅之一。週四（12/10）為本週最大單日暴跌，三大指數均跌逾 3%，週五為技術性回補反彈，整體仍無法扭轉當週跌勢。
+    </div>
+  </div>
+
+  <!-- KEY EVENTS -->
+  <div class="card">
+    <h2>重大市場事件</h2>
+    <ul class="event-list">
+      <li>
+        <strong>博通（Broadcom, AVGO）大漲近 9%，半導體板塊領漲那斯達克</strong><br>
+        週五科技/晶片類股顯著反彈，博通強勁上漲成為帶動那斯達克反彈的核心動力，部分彌補了週四 AI 拋售造成的損失。
+      </li>
+      <li>
+        <strong>原油價格暴跌 6%，能源板塊承壓</strong><br>
+        布倫特原油期貨（2月到期）結算價從週四 90.18 美元/桶大跌至 84.77 美元/桶，跌幅 6.0%，創四個月新低。能源 ETF（XLE）盤中一度跌 -4.8%，拖累道瓊維持跌勢；航空股則因油價下跌而獲益上漲。
+      </li>
+      <li>
+        <strong>週四暴跌後的技術性反彈（本週最大日損失為週四）</strong><br>
+        週四（12/10）道瓊重挫 1,586.58點（-3.1%），標普500 下跌 2.91%，納斯達克 -3.03%，英偉達（NVDA）單日跌 -5.46%。週五在博通帶動下出現部分反彈，但整體未能扭轉當週頹勢。
+      </li>
+      <li>
+        <strong>AI 數據中心融資危機持續發酵</strong><br>
+        英偉達旗下投資的 Nscale 宣布暫停西維吉尼亞州 AI 數據中心建設，引發市場對 AI 基礎建設融資泡沫的憂慮。受波及個股：IREN（-12%）、CoreWeave（-7%）、Nebius（-6.6%），此為週四大跌核心觸發點，週五情緒略有緩解。
+      </li>
+      <li>
+        <strong>指數走勢出現明顯分化</strong><br>
+        週五科技/那斯達克反彈（+1.09%），而道瓊因能源股重挫和小型股繼續承壓，收盤仍下跌 0.31%，三大指數走勢出現明顯分化。
+      </li>
+    </ul>
+  </div>
+
+  <!-- MACRO FACTORS -->
+  <div class="card">
+    <h2>宏觀因素分析</h2>
+
+    <h3>聯準會（Fed）動態</h3>
+    <ul class="event-list">
+      <li>
+        <strong>升息 25個基點，鷹派立場延續</strong><br>
+        聯準會於本週（約12/10）宣布升息 25個基點，將聯邦基金利率目標區間提升至 <strong>4.00%–4.25%</strong>。
+        點陣圖顯示 2027年可能還有 50個基點的額外升息空間，官員（Waller、Goolsbee等）後續發言進一步強化鷹派預期。
+      </li>
+    </ul>
+
+    <h3>11月 CPI 通膨數據</h3>
+    <table style="margin-top:8px;">
+      <thead>
+        <tr>
+          <th>指標</th>
+          <th>月環比</th>
+          <th>年比</th>
+          <th>說明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>整體 CPI</td>
+          <td class="down">-0.1%</td>
+          <td class="neutral">3.7%</td>
+          <td>受汽油與燃油價格下跌拖累</td>
+        </tr>
+        <tr>
+          <td>核心 CPI（剔除食品能源）</td>
+          <td class="down">+0.2%</td>
+          <td class="down">2.9%</td>
+          <td>黏性較高，支持Fed鷹派立場</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>其他宏觀因素</h3>
+    <ul class="event-list" style="margin-top:8px;">
+      <li>
+        <strong>地緣政治與能源供給</strong><br>
+        原油大跌 6% 部分源於市場對全球需求放緩的擔憂，以及產油國供給動態，對通膨有短期緩解作用，但也反映了市場對全球經濟前景的悲觀預期。
+      </li>
+    </ul>
+  </div>
+
+  <!-- STOCKS TABLE -->
+  <div class="card">
+    <h2>重要個股與板塊動態</h2>
+    <table class="stock-table">
+      <thead>
+        <tr>
+          <th>個股 / 板塊</th>
+          <th>代碼</th>
+          <th>週五表現</th>
+          <th>說明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>博通 Broadcom</td>
+          <td>AVGO</td>
+          <td class="up">+近 9%</td>
+          <td>半導體反彈主力，提振那斯達克</td>
+        </tr>
+        <tr>
+          <td>英偉達 Nvidia</td>
+          <td>NVDA</td>
+          <td class="down">（週四 -5.46%）</td>
+          <td>AI 融資危機直接衝擊，逼近年內低點；週五有所反彈</td>
+        </tr>
+        <tr>
+          <td>半導體板塊整體</td>
+          <td>SOX</td>
+          <td class="up">週五反彈</td>
+          <td>週四大跌後技術性回補</td>
+        </tr>
+        <tr>
+          <td>IREN（AI算力）</td>
+          <td>IREN</td>
+          <td class="down">（週四 -12%）</td>
+          <td>AI 數據中心融資危機波及</td>
+        </tr>
+        <tr>
+          <td>CoreWeave</td>
+          <td>CRWV</td>
+          <td class="down">（週四 -7%）</td>
+          <td>AI 基礎建設融資擔憂</td>
+        </tr>
+        <tr>
+          <td>Nebius Group</td>
+          <td>NBIS</td>
+          <td class="down">（週四 -6.6%）</td>
+          <td>AI 生態鏈連帶下跌</td>
+        </tr>
+        <tr>
+          <td>能源板塊</td>
+          <td>XLE</td>
+          <td class="down">盤中 -4.8%</td>
+          <td>原油跌 6% 重創，拖累道瓊</td>
+        </tr>
+        <tr>
+          <td>航空股</td>
+          <td>—</td>
+          <td class="up">上漲</td>
+          <td>受益於油價大跌，燃油成本降低</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- RISKS -->
+  <div class="card">
+    <h2>風險與不確定因素</h2>
+    <ul class="risk-list">
+      <li>🔴 <strong>聯準會鷹派立場持續：</strong>升息至 4.00%–4.25%，點陣圖暗示 2027年仍有 50bp 升息空間，高利率環境對估值偏高的科技股不利。</li>
+      <li>🔴 <strong>核心通膨具黏性：</strong>11月核心 CPI 年增 2.9%，高於目標水準，Fed 降息預期遙遠，市場長端利率承壓。</li>
+      <li>🟠 <strong>AI 基礎建設融資危機：</strong>Nscale 暫停建設事件引發對 AI capex 泡沫的廣泛憂慮，可能持續衝擊 AI 相關個股。</li>
+      <li>🟠 <strong>能源市場波動：</strong>布倫特原油單日暴跌 6% 顯示能源市場高度不穩定，對能源板塊及通膨預測均帶來不確定性。</li>
+      <li>🟡 <strong>本週技術面受損：</strong>道瓊週線重挫 3.5%，主要指數本週均大幅回撤，短期技術面走弱，存在進一步下行風險。</li>
+      <li>🟡 <strong>市場情緒分化加劇：</strong>科技/那指與道瓊/小型股走勢分化加大，反映市場對不同板塊前景的分歧，波動性可能持續偏高。</li>
+    </ul>
+  </div>
+
+  <!-- MARKET SUMMARY -->
+  <div class="card">
+    <h2>市場總結</h2>
+    <div class="summary-box">
+      2026年12月11日（週五）是動盪一週的收尾。週四美股遭遇本週最大單日暴跌（道瓊 -3.1%，S&P 500 -2.91%，那斯達克 -3.03%），三重利空疊加：<strong>聯準會鷹派升息</strong>、<strong>AI 基礎建設融資危機發酵</strong>、<strong>核心通膨黏性超預期</strong>。週五在<strong>博通帶動半導體板塊反彈</strong>與<strong>原油大跌 6% 緩解通膨壓力</strong>的背景下，呈現「科技/那指反彈、道瓊/小型股繼續承壓」的分化走勢。整體而言，本週三大指數週線全部收跌（道瓊 -3.5%，S&P 500 -3.2%，那斯達克 -2.5%，羅素2000 -4.6%），是近期市場承壓的集中體現。
+    </div>
+  </div>
+
+  <!-- SOURCES -->
+  <div class="card">
+    <h2>資料來源</h2>
+    <div class="sources-cols">
+      <ul class="sources">
+        <li><a href="https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html" target="_blank">CNBC — Stock market news Dec. 11, 2026</a></li>
+        <li><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-11-132900064.html" target="_blank">Yahoo Finance — Stock Market News Dec 11</a></li>
+        <li><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html" target="_blank">Yahoo Finance — How major US stock indexes fared</a></li>
+        <li><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html" target="_blank">Yahoo Finance — Broadcom Jumps Nearly 9%</a></li>
+        <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/" target="_blank">Motley Fool — Broadcom Jumps, Nasdaq Bounces, Dow Slips</a></li>
+        <li><a href="https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-11-2026" target="_blank">WTOP — Major US stock indexes fared Friday</a></li>
+        <li><a href="https://swingfolio.com/daily/us/2026-12-11/afternoon" target="_blank">Swingfolio — S&P 500 +0.28% as chips rebound</a></li>
+        <li><a href="https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-11-2026/" target="_blank">Seattle Times — Major US stock indexes Dec 11</a></li>
+        <li><a href="https://stockmarketwatch.com/digest/2026-12-11" target="_blank">Stock Market Watch — Market Digest Dec 11</a></li>
+        <li><a href="https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html" target="_blank">Yahoo Finance — Weekly losses after volatile sell-off</a></li>
+        <li><a href="https://www.nasdaq.com/articles/stock-market-news-dec-11-2026" target="_blank">Nasdaq.com — Stock Market News Dec 11</a></li>
+        <li><a href="https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/" target="_blank">BNN Bloomberg — Wall Street halts global sell-off</a></li>
+        <li><a href="https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026" target="_blank">StockTitan — Market Today Live Dec 11: Oil Tumbles</a></li>
+      </ul>
+      <ul class="sources">
+        <li><a href="https://pro.thestreet.com/stock-market-today/2026-12-11" target="_blank">The Street — Stock Market Today Dec 11</a></li>
+        <li><a href="https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/11-december-2026" target="_blank">CaixaBank Research — Financial Markets Daily Report</a></li>
+        <li><a href="https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/" target="_blank">Vista P Global — Weekly Market Summary Dec 11</a></li>
+        <li><a href="https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/" target="_blank">InvestingLive — Americas FX wrap: Fed talks hikes, oil -6%</a></li>
+        <li><a href="https://www.fxbrokertrust.com/insights/fed-officials-discuss-more-rate-hikes-as-oil-slumps-6" target="_blank">FX Broker Trust — Fed Officials Discuss More Rate Hikes</a></li>
+        <li><a href="https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/" target="_blank">247 Wall St — Stock Market Today Dec 11</a></li>
+        <li><a href="https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html" target="_blank">Yahoo Finance — Stocks slide on AI financing worries</a></li>
+        <li><a href="https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-3-prozent-lower-at-2-646-16-as-oil-eases/70666726" target="_blank">Ad-Hoc News — Russell 2000 Closes -0.3% at 2,646.16</a></li>
+        <li><a href="https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6442119.shtml" target="_blank">新浪財經 — 道指重挫近1600點，AI融資擔憂加劇</a></li>
+        <li><a href="https://www.fx168news.com/express/fastnews/1484870" target="_blank">FX168速遞 — 道指那指標普500指數收盤數據</a></li>
+        <li><a href="https://techflowpost.com/article/36113/us-stocks-dec-11-dow-plunges-1586-nvidia-down-5-46-ai-data-center-funding-fears" target="_blank">TechFlow — 美股潮向：道指暴跌1586點，AI數據中心融資危機</a></li>
+        <li><a href="https://tickmill.com/cn/blog/daily-market-outlook-december-11-2026" target="_blank">Tickmill中文 — 每日市場觀點2026年12月11日</a></li>
+        <li><a href="http://big5.news.cn/gate/big5/www.xinhuanet.com/fortune/20251212/4ac1a1322c0a4731a8b3e502459b3e36/c.html" target="_blank">新華網 — 紐約股市三大股指11日漲跌不一</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    由 Claude evidence-researcher agent 自動搜索驗證 &nbsp;|&nbsp; 資料截至 2026-12-11 收盤 &nbsp;|&nbsp; 僅供參考，非投資建議
+  </footer>
+</div>
+</body>
+</html>
